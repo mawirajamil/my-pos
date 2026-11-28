@@ -1962,7 +1962,8 @@ function displayDashboard() {
     // Calculate profit from a sale
 function calculateSaleProfit(sale) {
     return (sale.items || []).reduce(function(sum, item) {
-        let cost = Number(item.buyPrice) || 0;
+        let cost = (Number(item.buyPrice) || 0) *
+    (Number(item.baseQuantity) || 1);
         let sellingPrice = Number(item.sellPrice) || 0;
         let quantity = Number(item.quantity) || 0;
 
