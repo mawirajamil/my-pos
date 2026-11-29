@@ -221,10 +221,25 @@ button {
 </header>
 
 <nav>
-    <button class="active" onclick="showScreen('dashboard', this)">DASHBOARD</button>
-    <button onclick="showScreen('checkout', this)">CHECKOUT</button>
-    <button onclick="showScreen('management', this)">PRODUCTS</button>
-    <button onclick="showScreen('history', this)">SALES HISTORY</button>
+    <button class="active" onclick="showScreen('dashboard', this)">
+        <span class="nav-icon">◉</span>
+        <span>Dashboard</span>
+    </button>
+
+    <button onclick="showScreen('checkout', this)">
+        <span class="nav-icon">🛒</span>
+        <span>Checkout</span>
+    </button>
+
+    <button onclick="showScreen('management', this)">
+        <span class="nav-icon">📦</span>
+        <span>Products</span>
+    </button>
+
+    <button onclick="showScreen('history', this)">
+        <span class="nav-icon">🧾</span>
+        <span>Transactions</span>
+    </button>
 </nav>
 
 <div class="container">
